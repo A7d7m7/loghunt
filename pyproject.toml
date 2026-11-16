@@ -18,5 +18,8 @@ loghunt = "loghunt.cli:main"
 [tool.setuptools.package-data]
 loghunt = ["templates/*.html"]
 
+[tool.setuptools.packages.find]
+include = ["loghunt*"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]

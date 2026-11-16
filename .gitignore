@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+instance/
+*.db
+*.sqlite*
+*.log
+!samples/*.log
+.env*
+.obsidian/
+Obsidian*/

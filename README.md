@@ -50,3 +50,4 @@ tests/            Parser, detection and integration checks
 ```
 
 Versions follow `vMAJOR.MINOR.PATCH`. Use `feat/`, `fix/` or `chore/` branches and focused commits. Personal learning notes live outside this repository.
+
